@@ -390,6 +390,53 @@ title: CV — Shreya Mukherjee
       line-height: 1.7;
     }
     .talk-meta strong { color: var(--navy); }
+    .talk-meta a { color: var(--navy); }
+
+    /* ─── Publications ────────────────────────────────────────────────  */
+    .pub-item {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .pub-item:last-child { border-bottom: none; }
+
+    .pub-title {
+      font-family: var(--serif-display);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 0.3rem;
+    }
+    .pub-authors { font-size: 0.93rem; color: var(--text); }
+    .pub-authors strong { color: var(--navy); }
+    .pub-meta {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+    .pub-links { margin-top: 0.5rem; display: flex; gap: 0.6rem; }
+    .pub-links a {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      border-left: 2.5px solid var(--gold);
+      padding: 0.15rem 0.7rem;
+      border-radius: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .pub-links a:hover { color: var(--gold); border-color: var(--gold); }
+
+    .pub-abstract { margin-top: 0.6rem; font-size: 0.93rem; line-height: 1.75; }
+    .pub-abstract summary {
+      cursor: pointer;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .pub-abstract p { margin-top: 0.5rem; color: var(--text); }
 
     /* ─── Skills ─────────────────────────────────────────────────────  */
     .skills-grid {
@@ -503,6 +550,37 @@ title: CV — Shreya Mukherjee
       </div>
     </section>
 
+    <!-- Publications -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Publications</h2>
+      <div class="pub-item">
+        <div class="pub-title">Probing Dynamical Dark Energy with Hyper Suprime-Cam Year 3 Cosmic Shear</div>
+        <div class="pub-authors"><strong>Shreya Mukherjee</strong>, Surhud More</div>
+        <div class="pub-meta">
+          Submitted to <em>Physical Review D</em> · arXiv:2611.34650 [astro-ph.CO] · 2026
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2611.34650" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://arxiv.org/pdf/2611.34650" target="_blank" rel="noopener">PDF</a>
+        </div>
+        <details class="pub-abstract">
+          <summary>Abstract</summary>
+          <p>
+            We present an extended cosmological analysis of the real-space cosmic shear two-point
+            correlation functions from the Hyper Suprime-Cam Year 3 survey, constraining both a
+            constant (wCDM) and a time-varying (w<sub>0</sub>w<sub>a</sub>CDM) dark energy equation
+            of state. Combining HSC-Y3 with DESI DR2 BAO, the DES supernova sample (DOVEKIE) and BBN
+            priors, we find w = −0.936<sup>+0.074</sup><sub>−0.067</sub> for wCDM, and
+            w<sub>0</sub> = −0.832<sup>+0.071</sup><sub>−0.059</sub>,
+            w<sub>a</sub> = −1.23<sup>+0.66</sup><sub>−0.44</sub> for w<sub>0</sub>w<sub>a</sub>CDM,
+            a 2.4σ preference for dynamical dark energy. The weak lensing amplitude
+            (S<sub>8</sub> ≈ 0.77) is robust to these extensions, and the dynamical signal is driven
+            primarily by the geometric distance probes.
+          </p>
+        </details>
+      </div>
+    </section>
+
     <!-- Education -->
     <section class="cv-section">
       <h2 class="cv-section-title">Education</h2>
@@ -593,7 +671,7 @@ title: CV — Shreya Mukherjee
         <div class="talk-meta">
           Contributed In-Person Talk (7 min) · <strong>ICTP Summer School on Cosmology</strong> (smr 4223)<br />
           The Abdus Salam International Centre for Theoretical Physics, Trieste, Italy · 8 July 2026<br />
-          Attended Cosmology Summer School (smr 4223) at ICTP (in-person) from 29th June, 2026 to 10th July, 2026
+          Based on <a href="https://arxiv.org/abs/2611.34650" target="_blank" rel="noopener">arXiv:2611.34650</a> · Attended Cosmology Summer School (smr 4223) at ICTP (in-person) from 29th June, 2026 to 10th July, 2026
         </div>
       </div>
     </section>
@@ -675,7 +753,7 @@ title: CV — Shreya Mukherjee
   </main>
 
   <footer class="cv-footer">
-    Last updated May 2026 &nbsp;·&nbsp; Shreya Mukherjee &nbsp;·&nbsp; IUCAA, Pune
+    Last updated November 2026 &nbsp;·&nbsp; Shreya Mukherjee &nbsp;·&nbsp; IUCAA, Pune
   </footer>
 
   <script>
