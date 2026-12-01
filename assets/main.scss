@@ -17,3 +17,11 @@ h1, h2, h3, .site-title, .page-heading {
 .site-header { border-top: 5px solid #c9a84c; border-bottom: 1px solid #d0cec8; }
 .site-title, .site-title:visited { color: #1a2540; letter-spacing: 0.04em; }
 a:hover { color: #8a6d1f; }
+.page-content a {
+  color: #2b4a9c;
+  text-decoration: underline;
+  text-decoration-color: #c9a84c;
+  text-underline-offset: 3px;
+}
+.page-content a:hover { color: #8a6d1f; }
+.page-content a.post-link { color: #1a2540; text-decoration: none; }

@@ -497,18 +497,25 @@ title: CV — Shreya Mukherjee
 
     /* ─── Print ───────────────────────────────────────────────────────  */
     @media print {
-      .back-bar { display: none; }
+      html { font-size: 14.5px; }
+      body { background: white; }
+      .back-bar, .cv-actions { display: none; }
       .cv-header {
         background: var(--midnight) !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
+        padding: 1.8rem 2rem 1.6rem;
       }
-      body { background: white; }
-      .cv-section { animation: none; }
-      .cv-actions { display: none; }
-      .cv-section { break-inside: avoid; }
+      .cv-body { padding: 1.4rem 0 0; }
+      .cv-section { animation: none; margin-bottom: 1.4rem; }
+      .cv-section-title { break-after: avoid; }
+      .edu-item, .exp-item, .research-item, .talk-item,
+      .pub-item, .phd-card, .award-list li { break-inside: avoid; }
+      .edu-item { padding: 0.6rem 0; }
+      .exp-item, .research-item, .talk-item, .pub-item { padding: 0.55rem 0; }
+      .award-list li { padding: 0.35rem 0; }
     }
-    @page { margin: 14mm; }
+    @page { margin: 12mm; }
 
     /* ─── Responsive ──────────────────────────────────────────────────  */
     @media (max-width: 600px) {
