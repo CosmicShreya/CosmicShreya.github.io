@@ -444,7 +444,7 @@ title: CV — Shreya Mukherjee
     /* ─── Skills ─────────────────────────────────────────────────────  */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
       gap: 0.75rem;
     }
 
@@ -480,6 +480,21 @@ title: CV — Shreya Mukherjee
       font-style: italic;
     }
 
+    .cv-actions { margin-top: 1.4rem; }
+    .cv-download {
+      display: inline-block;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 0.35rem 1.1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .cv-download:hover { background: var(--gold); color: var(--midnight); }
+
     /* ─── Print ───────────────────────────────────────────────────────  */
     @media print {
       .back-bar { display: none; }
@@ -490,7 +505,10 @@ title: CV — Shreya Mukherjee
       }
       body { background: white; }
       .cv-section { animation: none; }
+      .cv-actions { display: none; }
+      .cv-section { break-inside: avoid; }
     }
+    @page { margin: 14mm; }
 
     /* ─── Responsive ──────────────────────────────────────────────────  */
     @media (max-width: 600px) {
@@ -499,7 +517,19 @@ title: CV — Shreya Mukherjee
       .edu-item, .exp-item { grid-template-columns: 1fr; }
       .edu-year, .exp-period, .edu-marks, .exp-stipend { text-align: left; }
       .award-body { display: none; }
-      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .skills-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ─── Dark mode (screen only) ─────────────────────────────────────  */
+    @media screen and (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1120;
+        --surface: #151b30;
+        --text: #e9e6dc;
+        --text-muted: #9ea3b8;
+        --rule: #2a3250;
+        --navy: #aebcf0;
+      }
     }
   </style>
 </head>
@@ -520,7 +550,12 @@ title: CV — Shreya Mukherjee
         <span class="sep">·</span>
         <a href="https://github.com/CosmicShreya" target="_blank" rel="noopener">github.com/CosmicShreya</a>
         <span class="sep">·</span>
+        <a href="https://orcid.org/0009-0008-6434-0529" target="_blank" rel="noopener">ORCID</a>
+        <span class="sep">·</span>
         <span><a href="https://www.iucaa.in" target="_blank">IUCAA</a>, Pune</span>
+      </div>
+      <div class="cv-actions">
+        <a href="#" class="cv-download" onclick="window.print(); return false;">Download PDF</a>
       </div>
     </div>
   </header>
@@ -536,6 +571,7 @@ title: CV — Shreya Mukherjee
         <span class="pill">Weak-lensing Cosmic Shear</span>
         <span class="pill">Gravitational Lensing</span>
         <span class="pill">General Theory of Relativity</span>
+        <span class="pill">Dark Energy</span>
         <span class="pill">Large-scale Structure</span>
       </div>
     </section>
@@ -565,6 +601,7 @@ title: CV — Shreya Mukherjee
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2611.34650" target="_blank" rel="noopener">arXiv</a>
           <a href="https://arxiv.org/pdf/2611.34650" target="_blank" rel="noopener">PDF</a>
+          <a href="https://scixplorer.org/abs/2026arXiv261134650M/abstract" target="_blank" rel="noopener">ADS</a>
         </div>
         <details class="pub-abstract">
           <summary>Abstract</summary>
@@ -646,7 +683,7 @@ title: CV — Shreya Mukherjee
       </div>
 
       <div class="research-item">
-        <div class="research-item-title">Long Term Visitor Student's Programme — String Theory</div>
+        <div class="research-item-title">Long Term Visitor Student's Programme</div>
         <div class="research-item-meta">
           <strong>International Centre for Theoretical Sciences (ICTS), Bengaluru</strong> · Supervisor: Prof. Ashok Sen · 2023
         </div>
@@ -743,8 +780,30 @@ title: CV — Shreya Mukherjee
           </div>
         </div>
         <div class="skill-group">
-          <div class="skill-group-label">Analysis &amp; Tools</div>
+          <div class="skill-group-label">Cosmological Inference</div>
           <div class="skill-tags">
+            <span class="skill-tag">CosmoSIS</span>
+            <span class="skill-tag">CAMB</span>
+            <span class="skill-tag">PolyChord</span>
+            <span class="skill-tag">MultiNest</span>
+            <span class="skill-tag">BACCO</span>
+            <span class="skill-tag">HMCode</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Methods</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Bayesian inference</span>
+            <span class="skill-tag">Nested sampling</span>
+            <span class="skill-tag">Weak-lensing 2PCFs (TreeCorr)</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Computing &amp; Tools</div>
+          <div class="skill-tags">
+            <span class="skill-tag">HPC clusters</span>
+            <span class="skill-tag">Linux / shell</span>
+            <span class="skill-tag">Git &amp; GitHub</span>
             <span class="skill-tag">ROOT</span>
             <span class="skill-tag">gnuplot</span>
             <span class="skill-tag">LaTeX</span>
@@ -756,7 +815,7 @@ title: CV — Shreya Mukherjee
   </main>
 
   <footer class="cv-footer">
-    Last updated November 2026 &nbsp;·&nbsp; Shreya Mukherjee &nbsp;·&nbsp; IUCAA, Pune
+        Last updated {{ site.time | date: "%B %Y" }} &nbsp;·&nbsp; Shreya Mukherjee &nbsp;·&nbsp; IUCAA, Pune
   </footer>
 
   <script>

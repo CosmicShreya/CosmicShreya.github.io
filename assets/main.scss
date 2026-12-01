@@ -1,0 +1,19 @@
+---
+---
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap");
+
+$base-font-family: "Crimson Pro", Georgia, serif;
+$base-font-size:   19px;
+$text-color:       #1c1c1e;
+$brand-color:      #1a2540;
+$background-color: #f8f7f4;
+
+@import "minima";
+
+h1, h2, h3, .site-title, .page-heading {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+}
+.site-header { border-top: 5px solid #c9a84c; border-bottom: 1px solid #d0cec8; }
+.site-title, .site-title:visited { color: #1a2540; letter-spacing: 0.04em; }
+a:hover { color: #8a6d1f; }
